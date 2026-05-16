@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "520320265455",
+    "firebase_url": "https://raktavahini-a062f-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "raktavahini-a062f",
+    "storage_bucket": "raktavahini-a062f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520320265455:android:1f03ec869fcf0cf3f6ff1a",
+        "android_client_info": {
+          "package_name": "com.example.raktavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzGp4QGsKrzzdkUX3c4VVHR2vIGXidf5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:520320265455:android:624d604347d8ee1af6ff1a",
+        "android_client_info": {
+          "package_name": "com.raktavahini.raktavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzGp4QGsKrzzdkUX3c4VVHR2vIGXidf5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
